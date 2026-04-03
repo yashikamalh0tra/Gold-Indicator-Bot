@@ -1,0 +1,5 @@
+pandas
+yfinance
+beautifulsoup4
+requests
+python-telegram-bot

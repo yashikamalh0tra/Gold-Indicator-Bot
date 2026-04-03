@@ -1,0 +1,10 @@
+# Ignore environment variables
+.env
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore local system files
+.DS_Store
+Thumbs.db
